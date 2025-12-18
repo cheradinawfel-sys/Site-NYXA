@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mode de paiement</title>
+    <link rel="stylesheet" href="nyxa.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <a href="Accueil.html"> <img src="Images/logonyxa.png" class="logo-haut"></a>
+
+    <nav class="navigation">
+        <a href="#">Notre histoire</a>
+        <a href="lacouette.html">La couette</a>
+        <a href="techno.html">Notre technologie</a>
+    </nav>
+
+    <div class="actions">
+      <div class="panier"><a href="paiement.html"><img src="Images/panier.svg"></a></div>
+        <button class="btn-connexion">Se connecter</button>
+    </div>
+</header>
+
+<!-- ================= TITRE ================= -->
+<section class="titre-page">
+    <h1>
+        <span class="icone"><img src="Images/voiture.png"></span>
+        Mode de paiement
+    </h1>
+    <div class="ligne-titre"></div>
+</section>
+
+<!-- ================= CONTENU ================= -->
+<section class="contenu">
+
+    <!-- ----- FORMULAIRE ----- -->
+    <div class="formulaire">
+
+        <h2>Paiement</h2>
+
+        <label>Nom</label>
+        <input type="text">
+
+        <label>Card number</label>
+        <input type="text" placeholder="Placeholder">
+
+        <div class="ligne-double">
+            <div>
+                <label>Expiry</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>CVV</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <label>Mail</label>
+        <input type="email" placeholder="email@example.com">
+
+        <label>Pays</label>
+        <select>
+            <option>Select one...</option>
+        </select>
+
+        <div class="ligne-double">
+            <div>
+                <label>Ville</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>Code postal</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <h3>Choisis ton mode de livraison</h3>
+
+        <!-- OPTIONS -->
+        <div class="option">
+            <span><img src="Images/iconecarton.png"></span>
+            <p>Livraison à domicile en boîte aux lettres</p>
+            <input type="radio" name="livraison">
+        </div>
+
+        <div class="option">
+            <span><img src="Images/iconecarton.png"></span>
+            <p>La livraison à domicile contre signature</p>
+            <input type="radio" name="livraison">
+        </div>
+
+        <div class="option">
+            <span><img src="Images/iconecarton.png"></span>
+            <p>Livraison dans un point de retrait</p>
+            <input type="radio" name="livraison">
+        </div>
+
+        <button class="btn-suivant">Suivant ></button>
+    </div>
+
+    <!-- ----- VISUELS ----- -->
+    <div class="visuels">
+        <img src="Images/litsansfond.png" alt="Lit Nyxa">
+        <img src="Images/couettefondnoir.png" alt="Couette Nyxa">
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-haut">
+        <img src="Images/logonyxa.png" class="logo-footer">
+        <nav>
+            <a href="#">Notre histoire</a>
+            <a href="#">La couette</a>
+            <a href="#">Notre technologie</a>
+            <a href="#">Formulaire</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+
+    <div class="footer-bas">
+        <a href="#">Mention légal</a>
+        <a href="#">Cookies</a>
+        <a href="#">Politique de confidentialité</a>
+    </div>
+</footer>
+
+</body>
+</html>

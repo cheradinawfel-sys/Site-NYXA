@@ -1,0 +1,724 @@
+/* ================= RESET GLOBAL ================= */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* ================= BODY GLOBAL ================= */
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(40, 60, 255, 0.35), transparent 60%),
+    radial-gradient(circle at 80% 80%, rgba(20, 30, 180, 0.25), transparent 60%),
+    linear-gradient(135deg, #0b0f3b 0%, #05061a 40%, #000000 100%);
+  background-attachment: fixed;
+  color: white;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+ position: sticky;
+top: 0;
+z-index: 1000;
+
+}
+
+.logo-haut {
+  height: 55px;
+}
+
+.navigation {
+  display: flex;
+  gap: 30px;
+  padding: 12px 30px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 30px;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.panier {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* ================= BOUTONS ================= */
+.btn,
+.btn-connexion,
+.btn-suivant {
+  background: linear-gradient(90deg, #1c2bff, #0b0fd6);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ================= HERO (ACCUEIL) ================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 80px;
+  gap: 60px;
+}
+
+.hero-texte {
+  width: 55%;
+}
+
+.hero-texte .btn {
+  margin-top: 10px;
+}
+
+
+
+.logo-nyxa {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.accroche {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.85;
+  max-width: 520px;
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  width: 1700px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  width: 60%;
+  max-width: 600px;
+}
+
+
+.litbanner {
+  width: 100%;
+}
+
+/* ================= SECTION BLANCHE ================= */
+.section-blanche {
+  background: white;
+  margin-top: 50px;
+}
+
+.ligne-degradee {
+  height: 6px;
+  background: linear-gradient(90deg, #2f3bff, #ff2f2f);
+}
+
+.contenu-blanc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  gap: 60px;
+  color: black;
+}
+
+.texte-ia {
+  width: 55%;
+}
+
+.texte-ia h2 {
+  font-size: 48px;
+  margin-bottom: 25px;
+}
+
+.texte-ia p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 520px;
+  margin-bottom: 30px;
+}
+
+.image-ia {
+  width: 45%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.image-ia img {
+  width: 80%;
+  max-width: 420px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.image-ia img:hover {
+  transform: scale(1.05);
+}
+
+/* TEXTE DÉGRADÉ */
+.textedegrade {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  background: linear-gradient(90deg, #1c2bff, #f20000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ================= MATIÈRES ================= */
+.matieres {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.cartes-matieres {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.carte {
+  background: #101040;
+  padding: 30px;
+  width: 220px;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.carte:hover {
+  transform: translateY(-10px);
+}
+
+/* ================= PARTENAIRES ================= */
+.partenaires {
+  background: #1a1aff;
+  padding: 60px 50px;
+  text-align: center;
+}
+
+.logos-partenaires img {
+  width: 60px;
+  margin: 15px;
+  border-radius: 50%;
+  background: white;
+  padding: 10px;
+}
+
+/* ================= AVIS ================= */
+.avis {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.cartes-avis img {
+  width: 300px;
+  margin: 20px;
+  border-radius: 15px;
+}
+
+/* ================= PAGE PAIEMENT ================= */
+.titre-page {
+  text-align: center;
+  color: white;
+  margin: 40px 0;
+}
+
+.icone img {
+  width: 30px;       /* largeur adaptée */
+  height: auto;      /* conserve les proportions */
+  vertical-align: middle; /* aligne l’icône avec le texte */
+  margin-right: 10px; /* espace entre icône et texte */
+}
+
+.titre-page h1 {
+  font-size: 36px;
+}
+
+.ligne-titre {
+  width: 300px;
+  height: 2px;
+  background: white;
+  margin: 10px auto;
+}
+
+.contenu {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  margin: 0 80px;
+  border-radius: 30px;
+  padding: 40px;
+  color: black;
+}
+
+/* FORMULAIRE */
+.formulaire {
+  width: 55%;
+}
+
+.formulaire h2 {
+  margin-bottom: 20px;
+}
+
+.formulaire label {
+  display: block;
+  margin: 15px 0 5px;
+}
+
+.formulaire input,
+.formulaire select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.ligne-double {
+  display: flex;
+  gap: 20px;
+}
+
+.ligne-double div {
+  width: 100%;
+}
+
+.formulaire h3 {
+  margin: 30px 0 15px;
+}
+
+/* OPTIONS LIVRAISON */
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* VISUELS */
+.visuels {
+  width: 35%;
+  background: black;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.visuels img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.visuels img:hover {
+  transform: scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  margin-top: 80px;
+  background: linear-gradient(180deg, #0b0fd6, #060861);
+  color: white;
+  padding: 40px 60px;
+}
+
+.footer-haut {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-footer {
+  height: 50px;
+}
+
+.footer-haut nav a {
+  margin-right: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.footer-bas {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.footer-bas a {
+  color: white;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+/* ================= HERO ================= */
+.hero-couette {
+  text-align: center;
+  padding: 80px 10%; /* marge de 10% */
+}
+
+.hero-couette-texte .titre-blanc {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: white; /* texte blanc */
+}
+
+/* bouton déjà centré grâce au text-align du conteneur */
+.hero-couette .btn {
+  margin-top: 20px;
+}
+
+/* ================= IMAGE DU COUPLE ================= */
+.image-couple img {
+  width: 100%;
+  max-width: 1060px;
+  display: block;
+  margin: 0 auto;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+/* ================= RECTANGLE BLANC ================= */
+.rectangle-blanc {
+  background: white;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1060px;
+  padding: 60px 10%;
+  box-sizing: border-box;
+  color: black;
+}
+
+.contenu-blanc-couette {
+  text-align: center;
+}
+
+
+
+/* TITRE DANS RECTANGLE BLANC AVEC DÉGRADÉ */
+.contenu-blanc-couette .titre-degrade {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #1c2bff, #f20000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.contenu-blanc-couette p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.contenu-blanc-couette img {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* =========================
+   PAGE SE CONNECTER
+   ========================= */
+
+.login-section {
+  min-height: 100vh;
+  padding: 120px 40px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(60,70,255,0.35), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(80,0,180,0.35), transparent 50%),
+    linear-gradient(135deg, #05010d, #0b0f3f);
+}
+
+/* Carte principale */
+.login-card {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 24px;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+
+/* Image à gauche */
+.login-image {
+  width: 50%;
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Contenu à droite */
+.login-content {
+  width: 50%;
+  padding: 60px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Titre */
+.login-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Labels */
+.login-content label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+/* Inputs */
+.login-content input {
+  margin-bottom: 25px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  outline: none;
+  font-size: 16px;
+  background: #ffffff;
+}
+
+.login-content input:focus {
+  border-color: #6b6bff;
+}
+
+/* Lien créer un compte */
+.create-account {
+  color: #b6b6ff;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 30px;
+  width: fit-content;
+}
+
+.create-account:hover {
+  text-decoration: underline;
+}
+
+/* Bouton */
+.btn-primary {
+  width: 160px;
+  padding: 12px 0;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg, #4c5cff, #1b1fff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(80, 90, 255, 0.45);
+}
+
+/* ================= PAGE TECHNO ================= */
+
+.techno {
+  padding: 120px 0 100px;
+  text-align: center;
+  color: white;
+}
+
+/* TITRE */
+.techno-header h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.techno-header p {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-bottom: 70px;
+}
+
+/* CERCLE PRINCIPAL */
+.techno-cercle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.techno-cercle {
+  width: 420px;
+  max-width: 90%;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.techno-cercle:hover {
+  transform: scale(1.04);
+}
+
+/* INDICATEURS */
+.techno-indicateurs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 35px 0 80px;
+}
+
+.techno-indicateurs span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid white;
+  opacity: 0.4;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.techno-indicateurs span.actif {
+  background: white;
+  opacity: 1;
+}
+
+/* IMAGE DU BAS */
+.techno-image-bas {
+  display: flex;
+  justify-content: center;
+}
+
+.techno-image-bas img {
+  width: 70%;
+  max-width: 900px;
+  border-radius: 25px;
+}
+
+/* ================= PAGE TECHNO ================= */
+
+.techno {
+  padding: 120px 0;
+  text-align: center;
+  color: white;
+}
+
+/* ===== TITRE ===== */
+.techno-titre {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 80px;
+}
+
+/* ===== GROS RECTANGLE BLANC ===== */
+.techno-rectangle {
+  width: 75%;
+  max-width: 1000px;
+  margin: 0 auto 120px;
+
+  background: white;
+  border-radius: 40px;
+
+  padding: 100px 40px 70px;
+
+  /* Ombre douce comme Figma */
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.25);
+
+  /* Centrage du contenu */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== CERCLE ===== */
+.techno-cercle {
+  width: 1000px;
+
+  margin-bottom: 50px;
+
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.techno-cercle:hover {
+  transform: scale(1.05);
+}
+
+/* ===== INDICATEURS ===== */
+.techno-indicateurs {
+  display: flex;
+  gap: 14px;
+}
+
+.techno-indicateurs span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #000;
+  opacity: 0.3;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.techno-indicateurs span.actif {
+  background: #000;
+  opacity: 1;
+}
+
+/* ===== IMAGE DU BAS ===== */
+.techno-image-bas {
+  display: flex;
+  justify-content: center;
+}
+
+.techno-image-bas img {
+  width: 80%;
+  max-width: 1100px;
+  border-radius: 30px;
+}
+
